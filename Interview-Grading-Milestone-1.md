@@ -1,4 +1,7 @@
-**Roles:** 
+**Team name:**
+caterpillars
+
+**Team members and Roles:** 
 
 Anusha Basavaraja – Moderator
 
