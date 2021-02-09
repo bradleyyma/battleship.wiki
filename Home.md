@@ -1,1 +1,1 @@
-Welcome to the CSCI4448-T19 wiki!
+Welcome to the CSCI4448 Team Caterpillars wiki!
