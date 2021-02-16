@@ -1,4 +1,3 @@
-# Milestone 2 Meeting 1
 ## Meeting Information
 **Meeting Date/Time:** 2/15, 4-6pm   
 **Meeting Purpose:** Discuss the initial TDD development of battleship  
@@ -25,7 +24,10 @@ item | who | notes |
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | item | who | due_date |
+| N | TDD Grid | A | 2/19 |
+| N | TDD Grid | M | 2/19 |
+| N | TDD Fleet | J | 2/19 |
+| N | TDD Ship | B | 2/19 |
 
 ## Other Notes & Information
 N/A
