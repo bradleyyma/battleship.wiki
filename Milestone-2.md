@@ -4,7 +4,7 @@
 
 ## User Stories/Cases
 1. As a player, I would like to choose where to put my battleships, so that I have control of the game.
-2.
+2. As a player, considering the grid size and maximum no. of ships for each player, I would like to choose the combination of different types ships on my fleet.
 
 ## Plan
 * Complete TDD code development of basic requirements of battleship
