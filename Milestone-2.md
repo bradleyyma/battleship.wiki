@@ -7,6 +7,7 @@
 2. As a player, considering the grid size and maximum no. of ships for each player, I would like to choose the combination of different types ships on my fleet.
 
 ## Plan
+* As per the different stages in Design thought process, after successful completion of 1st three stages - Empathize, Design, Ideate, we are now at the initial stage of prototype implementation with lot of discussions, debates, agreements and time management.
 * Complete TDD code development of basic requirements of battleship.
   
 ## Time estimates:
