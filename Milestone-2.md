@@ -7,9 +7,11 @@
 2. As a player, considering the grid size and maximum no. of ships for each player, I would like to choose the combination of different types ships on my fleet.
 
 ## Plan
-* Complete TDD code development of basic requirements of battleship
-  * Estimated Time:
-  * Actual Time:
+* Complete TDD code development of basic requirements of battleship.
+  
+## Time estimates:
+ * Estimated Time:
+ * Actual Time:
 
 ## Project Risks:
 * Unfamiliarity with TDD and JUnit
