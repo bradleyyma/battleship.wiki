@@ -13,7 +13,7 @@ People who attended:
 Item | Description
 ---- | ----
 TDD for Ship class | • Started with simple getter/setter unit tests<br>• Commited tests<br>• Started implementation<br>• <br>• 
-TDD for Grid class | • Began with initalization tests<br>• Finished addShip method<br>• <br>• <br>• 
+TDD for Grid class | • Began with initalization tests<br>• Finished addShip method<br>• Continued writing test for hitOrMiss() method. <br>• Committed the test before implementing the source code.<br>• Implemented hitOrMis() method in source code and checked if corresponding test succeeds or not.<br>• Followed the same procedure for other modules.
 
 ## Discussion Items
 Item | Who | Notes |
