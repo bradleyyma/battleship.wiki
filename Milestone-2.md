@@ -12,8 +12,8 @@
 * Complete TDD code development of basic requirements of battleship.
   
 ## Time estimates:
- * Estimated Time:
- * Actual Time:
+ * Estimated Time: 3hrs
+ * Actual Time: 4.5hrs
 
 ## Project Risks:
 * Unfamiliarity with TDD and JUnit
