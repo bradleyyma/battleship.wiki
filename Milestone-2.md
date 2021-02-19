@@ -1,6 +1,7 @@
 ## Issues from Previous Milestone
 * Need to update gitignore: Done
 * Leave ship location responsibility with the grid: Done
+* Updated coding standard: Open brackets for if's/methods will be on the same line as statement call
 
 ## User Stories/Cases
 1. As a player, I would like to choose where to put my battleships, so that I have control of the game.
