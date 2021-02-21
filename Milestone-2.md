@@ -24,4 +24,4 @@
 * Communicate frequently and decide on which idea is best for the project
 
 ## Meeting minutes for Project Milestone 2:
-* Yet to be update during meeting.
+* Can be accessed on sidebar to the right (-->)
