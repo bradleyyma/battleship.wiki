@@ -14,6 +14,10 @@ People who will attend:
 ## Explain Accomplished Items
 
 ### Discuss Code and Tests 
+* Passes Test Suite
+* Coding Standards Followed
+* Quick Overview of code
+
 Item | Description
 ---- | ----
 Ship | Stores name, size, number of hits, and whether it is sunk
