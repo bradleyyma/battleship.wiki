@@ -1,10 +1,10 @@
-### Meeting Information
+# Meeting Information
 **Meeting Date/Time:** 2/24, 2:45am - 3:00pm   
 **Meeting Purpose:** Review Milestone 2 with Grader
 **Meeting Location:** Zoom  
 **Author:** Jaskrit
 
-### Attendees
+# Attendees
 People who will attend:
 - Team Members: Bradley, Anusha, Jaskrit, Maksim
 - Grader: Vasu
