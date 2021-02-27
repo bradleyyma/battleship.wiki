@@ -9,18 +9,15 @@
 
   
 ## Time estimates:
- * Estimated Time
-   * Captain's Quarters:
-
- * Actual Time: 4.5hrs
+|          | Captain's Quarters | Sonar Pulse | 
+| -------- | ------------------ | ----------- |
+| Estimated|                    |             |
+| Actual   |                    |             |
 
 ## Project Risks:
-* Unfamiliarity with TDD and JUnit
-* Unfamiliarity with Java in general
-* Disagreements in implementation ideas
+* The additional overhead of refactoring our grid class before starting on the requirements for milestone 3
 ### Mitigation Strategies
-* Read documentation from class and outside resources
-* Communicate frequently and decide on which idea is best for the project
+* Follow TDD strategies to make sure our new refactored grid class is up and running before attempting to start the new requirements. 
 
 ## Meeting minutes for Project Milestone 2:
 * Can be accessed on sidebar to the right (-->)
