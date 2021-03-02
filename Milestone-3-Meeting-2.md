@@ -2,8 +2,7 @@
 **Meeting Date/Time:** 3/1, 4-6pm   
 **Meeting Purpose:** Began Milestone 3 and began implementing the Sonar Pulse and the Weapons class
 **Meeting Location:** Zoom  
-**Scribe:** Maksim, Bradley  NOT DONE
-
+**Scribe:** Maksim, Bradley  ###THIS WIKI ENTRY IS NOT DONE###
 ## Attendees
 People who attended:
 - Bradley, Anusha, Jaskrit, Maksim
