@@ -7,13 +7,17 @@
 2. As a player, when I reach all requirements to use the sonar pulse, I am able to use this new weapon in order to receive info about my enemies fleet location.
 
 ## Plan
+* As per the different stages in Design thought process, after successful completion of 1st three stages - Empathize, Design, Ideate, we are now at the initial stage of prototype implementation with a lot of discussions, debates, disagreements, agreements and time management.
+* Complete TDD code development of basic requirements of battleship.
+  * Start with the smaller class first (Ship) and work up from there. 
+  * Since we do not need to deal with User I/O this milestone, and only need to implement the business logic of the game with two additional features, we can focus mainly on our Grid, Ship, and Fleet class.
 
   
 ## Time estimates:
 |          | Captain's Quarters | Sonar Pulse | 
 | -------- | ------------------ | ----------- |
-| Estimated|                    |             |
-| Actual   |                    |             |
+| Estimated|       3hrs         |             |
+| Actual   |       4hrs         |             |
 
 ## Project Risks:
 * The additional overhead of refactoring our grid class before starting on the requirements for milestone 3
