@@ -1,5 +1,6 @@
 ## Issues from Previous Milestone
 * Refactor Grid Class into two subclasses : in progress
+* Have separate subclasses for different type of ships.
 
 ## User Stories/Cases
 1. As a player, if I attack a ship at its captain's quarters, I will receive a "MISS" message if it is armoured, or a "SUNK <shipname>" if it is not.
@@ -19,5 +20,5 @@
 ### Mitigation Strategies
 * Follow TDD strategies to make sure our new refactored grid class is up and running before attempting to start the new requirements. 
 
-## Meeting minutes for Project Milestone 2:
+## Meeting minutes for Project Milestone 3:
 * Can be accessed on sidebar to the right (-->)
