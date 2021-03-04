@@ -22,8 +22,8 @@ Accommodate new requirements| All |• New data fields in ship class to keep tra
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| N | Attack() Seq Diagram and Class UML| A + J | 2/26 |
-| N | SonarPulse Seq Diagram and Class UML | M + B| 2/26 |
+| N | Implemented Captains Quarters| A + J | 3/01 |
+| N | Implemented SonarPulse  | M + B| 3/01 |
 
 
 ## Other Notes & Information
