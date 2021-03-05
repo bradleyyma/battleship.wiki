@@ -2,7 +2,7 @@
 **Meeting Date/Time:** 3/1, 4-6pm   
 **Meeting Purpose:** Continuing TDD and Pair Programming for the new requirements
 **Meeting Location:** Zoom  
-**Scribe:** Maksim, Bradley  ###THIS WIKI ENTRY IS NOT DONE###
+**Scribe:** Maksim, Bradley
 ## Attendees
 People who attended:
 - Bradley, Anusha, Jaskrit, Maksim
