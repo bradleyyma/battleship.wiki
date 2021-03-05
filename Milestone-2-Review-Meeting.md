@@ -1,5 +1,5 @@
 # Meeting Information
-**Meeting Date/Time:** 2/24, 2:45am - 3:00pm   
+**Meeting Date/Time:** 2/24, 2:45pm - 3:00pm   
 **Meeting Purpose:** Review Milestone 2 with Grader
 **Meeting Location:** Zoom  
 **Author:** Jaskrit
