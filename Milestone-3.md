@@ -1,9 +1,9 @@
 ## Issues from Previous Milestone
-* Refactor Grid Class into two subclasses : in progress
+* Refactor Grid Class into two subclasses
 * Have separate subclasses for different type of ships.
 
 ## User Stories/Cases
-1. As a player, if I attack a ship at its captain's quarters, I will receive a "MISS" message if it is armoured, or a "SUNK <shipname>" if it is not.
+1. As a player, if I attack a ship at its captain's quarters, I will receive a "MISS" message if it is armored, or a "SUNK <shipname>" if it is not.
 2. As a player, when I reach all requirements to use the sonar pulse, I am able to use this new weapon in order to receive info about my enemies fleet location.
 
 ## Plan
@@ -21,8 +21,10 @@
 
 ## Project Risks:
 * The additional overhead of refactoring our grid class before starting on the requirements for milestone 3
+* Lack of experience of all team members with all parts of the code
 ### Mitigation Strategies
 * Follow TDD strategies to make sure our new refactored grid class is up and running before attempting to start the new requirements. 
+* Discuss code with the team member experienced in that area. Read through tests to see the intention of the code.
 
 ## Meeting minutes for Project Milestone 3:
 * Can be accessed on sidebar to the right (-->)
