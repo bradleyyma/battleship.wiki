@@ -16,8 +16,8 @@
 ## Time estimates:
 |          | Captain's Quarters | Sonar Pulse | 
 | -------- | ------------------ | ----------- |
-| Estimated|       3hrs         |             |
-| Actual   |       5hrs         |             |
+| Estimated|       3hrs         |      3 hrs       |
+| Actual   |       5hrs         |      4 hrs       |
 
 ## Project Risks:
 * The additional overhead of refactoring our grid class before starting on the requirements for milestone 3
