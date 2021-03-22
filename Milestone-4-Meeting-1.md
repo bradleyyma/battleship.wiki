@@ -23,7 +23,7 @@ Accommodate new requirements| All |• New data fields in ship class to keep tra
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| N | Feature 1 - Submarine (ability to stay on surface or submerge and its movements)| A + J | 3/21 |
+| N | Feature 1 - Submarine (ability to stay on surface or submerge)| A + J | 3/21 |
 | N | Feature 2 - Space laser functionality | M + B| 3/21 |
 
 
