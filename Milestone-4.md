@@ -16,8 +16,8 @@
 ## Time estimates:
 |          | Submarine | Space Laser | Moving Fleet| 
 | -------- | ------------------ | ----------- | ----------- |
-| Estimated|       3hrs         |      3 hrs       |  3 hrs|
-| Actual   |        3hrs        |      3hrs     | |   4hrs  |
+| Estimated|       3hrs         |      3 hrs  |  3 hrs|
+| Actual   |        3hrs        |      3hrs     |   4hrs  |
 ## Project Risks:
 * 
 * 
