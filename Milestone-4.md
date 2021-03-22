@@ -19,8 +19,8 @@
 | Estimated|       3hrs         |      3 hrs  |  3 hrs|
 | Actual   |        3hrs        |      3hrs     |   4hrs  |
 ## Project Risks:
-* 
-* 
+* The additional overhead of refactoring our grid class after starting on the requirements for milestone 4.
+* Lack of experience of all team members with all parts of the code.
 ### Mitigation Strategies
 * 
 * 
