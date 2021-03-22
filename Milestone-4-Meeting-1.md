@@ -12,19 +12,19 @@ People who attended:
 
 Item | Description
 ---- | ----
-Stated with new features 1 & 2 |•Partial accomplishment of feature 1 & 2 •New ship added - submarine <br>• Refactor the existing code to adapt to the new change <br>• Allow the player to place the submarine on surface or submerge it 
+Stated with new features 1 & 2 (submarine + space laser) |•Partial accomplishment of feature 1 & 2 •New ship added - submarine <br>• Refactor the existing code to adapt to the new change <br>• Allow the player to place the submarine on surface or submerge it <br>• Started with adding tests and corresponding implementations for space laser
 
 ## Discussion Items
 Item | Who | Notes |
 ---- | ---- | ---- |
-Accommodate new requirements| All |• New data fields in ship class to keep track of captain's quarters<br>• Receiving attack method will need more logic to differentiate captain quarters or reg ship|
+Accommodate new requirements| All |• New data fields in ship class to keep track of submerge functionality<br>• New ship subclass for submarine <br>• New class/es to handle space laser functionality
 
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| N | Attack() Seq Diagram and Class UML| A + J | 2/26 |
-| N | SonarPulse Seq Diagram and Class UML | M + B| 2/26 |
+| N | Feature 1 - Submarine (ability to stay on surface or submerge and its movements)| A + J | 3/21 |
+| N | Feature 2 - Space laser functionality | M + B| 3/21 |
 
 
 ## Other Notes & Information
