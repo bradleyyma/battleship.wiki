@@ -12,7 +12,7 @@ People who attended:
 
 Item | Description
 ---- | ----
-Continuation with new features 1 & 2 (submarine + space laser) |•Total accomplishment of feature 1 & 2 •New ship added - submarine <br>• Refactor the existing code to adapt to the new change <br>• Allow the player to place the submarine on surface or submerge it <br>• Started with adding tests and corresponding implementations for space laser
+Continuation with new features 1 & 2 (submarine + space laser) |• Total accomplishment of feature 1 & 2 <br>• New ship added - submarine <br>• Refactor the existing code to adapt to the new change <br>• Allow the player to place the submarine on surface or submerge it <br>• Started with adding tests and corresponding implementations for space laser
 
 ## Discussion Items
 Item | Who | Notes |
