@@ -22,9 +22,11 @@
 ## Project Risks:
 * The additional overhead of refactoring our grid class after starting on the requirements for milestone 4.
 * Lack of experience of all team members with all parts of the code.
+* Lack of experience with new design patterns we are using, like the command pattern
 ### Mitigation Strategies
 * Follow TDD strategies to make sure our new refactored grid class is up and running before attempting to modify the other parts of the code in adding new features. 
 * Discuss code with the team member experienced in that area. Read through tests to see the intention of the code. 
+* Discuss design patterns in detail with a partner, look up extra resources
 
 ## Meeting minutes for Project Milestone 4:
 * Can be accessed on sidebar to the right (-->)
