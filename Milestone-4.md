@@ -1,5 +1,6 @@
 ## Issues from Previous Milestone
-* Extend Sonar Pulse Test to check if we can hit ship where sonar pulse indicates: 
+* Extend Sonar Pulse Test to check if we can hit ship where sonar pulse indicates 
+* Make Game and Player classes
 
 ## User Stories/Cases
 1. As a player, I can now place a submarine that is on the surface or submerged below, which allows me to place a ship below another ship.
