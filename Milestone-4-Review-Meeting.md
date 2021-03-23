@@ -42,4 +42,5 @@ Balance between writing unneeded code and designing for the future| Jaskrit, Bra
 | ---- | ---- | ---- | ---- |
 
 ## Other Notes & Information
-N/A
+Dimension and shape as a separate class
+Submarine depth might affect whether the space laser will hit or not
