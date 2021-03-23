@@ -7,7 +7,7 @@
 # Attendees
 People who will attend:
 - Team Members: Bradley, Anusha, Jaskrit, Maksim
-- Grader: Vasu
+- Grader: Dwight
 
 # Agenda
 
