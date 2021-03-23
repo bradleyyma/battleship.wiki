@@ -1,5 +1,4 @@
 ## Issues from Previous Milestone
-* Extend Sonar Pulse Test to check if we can hit ship where sonar pulse indicates 
 * Make Game and Player classes
 
 ## User Stories/Cases
