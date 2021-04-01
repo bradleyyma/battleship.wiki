@@ -3,7 +3,7 @@
 
 ## User Stories/Cases
 1. As a player, I can utilize a new weapon called Bomb, which allows me to attack in a "+" shape across the board of 3 tall and 3 wide. 
-2. As a player, I would like to introduced to the menu of the game through a android application
+2. As a player, I would like to introduced to the menu of the game through an android phone app, which allows for easy visualization and simple gui's. 
 
 ## Plan
 * As per the different stages in Design thought process, after successful completion of 1st three stages - Empathize, Design, Ideate, we are now at the initial stage of prototype implementation with a lot of discussions, debates, disagreements, agreements and time management.
@@ -13,18 +13,14 @@
 
   
 ## Time estimates:
-|          | Submarine | Space Laser | Moving Fleet| 
-| -------- | ------------------ | ----------- | ----------- |
-| Estimated|       3hrs         |      3 hrs  |  3 hrs|
-| Actual   |        3hrs        |      3hrs     |   4hrs  |
+|          | Bomb | Phone App Menu |
+| -------- | ------------------ | ----------- |
+| Estimated|       3hrs         |      3 hrs  |  
+| Actual   |           |      3hrs     |  
 ## Project Risks:
-* The additional overhead of refactoring our grid class after starting on the requirements for milestone 4.
-* Lack of experience of all team members with all parts of the code.
-* Lack of experience with new design patterns we are using, like the command pattern
+* New technology: we now have to rely on individual experience and research to be able to add a app layer to our business layer.
 ### Mitigation Strategies
-* Follow TDD strategies to make sure our new refactored grid class is up and running before attempting to modify the other parts of the code in adding new features. 
-* Discuss code with the team member experienced in that area. Read through tests to see the intention of the code. 
-* Discuss design patterns in detail with a partner, look up extra resources
+* Do thorough research on migration strategies.
 
-## Meeting minutes for Project Milestone 4:
+## Meeting minutes for Project Milestone 5:
 * Can be accessed on sidebar to the right (-->)
