@@ -16,7 +16,7 @@
 |          | Bomb | Phone App Menu |
 | -------- | ------------------ | ----------- |
 | Estimated|       3hrs         |      3 hrs  |  
-| Actual   |           |      3hrs     |  
+| Actual   |           |          |  
 ## Project Risks:
 * New technology: we now have to rely on individual experience and research to be able to add a app layer to our business layer.
 ### Mitigation Strategies
