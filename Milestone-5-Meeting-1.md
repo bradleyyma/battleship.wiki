@@ -12,7 +12,8 @@ People who attended:
 
 Item | Description
 ---- | ----
-Stated with new feature Bomb and started migration to android |• Partial accomplishment of feature 1 & 2 
+Stated with new feature Bomb and started migration to android |• Wrote tests and started on implementation
+Stated code migration to android |• Conducted research and started migrating to android
 
 ## Discussion Items
 Item | Who | Notes |
