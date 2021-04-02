@@ -1,6 +1,6 @@
 ## Meeting Information
 **Meeting Date/Time:** 4/2, 3pm-5pm   
-**Meeting Purpose:** To continue the discussion and implementation pertaining to new additional features provided.
+**Meeting Purpose:** To continue the discussion and implementation pertaining to new additional features provided.</br>
 **Meeting Location:** Zoom  
 **Scribe:** Bradley, Maksim
 
