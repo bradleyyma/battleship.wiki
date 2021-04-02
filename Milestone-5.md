@@ -23,7 +23,7 @@
 * Do thorough research on migration strategies.
 
 ## Refactoring Examples:
-1. ![](https://gyazo.com/490b0aff112ba4f370c3aedf159b115f)
+1. ![](https://i.gyazo.com/490b0aff112ba4f370c3aedf159b115f.png)
 
 ## Meeting minutes for Project Milestone 5:
 * Can be accessed on sidebar to the right (-->)
