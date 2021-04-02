@@ -12,12 +12,15 @@ People who attended:
 
 Item | Description
 ---- | ----
-Stated with new feature Bomb and started migration to android |• Partial accomplishment of feature 1 & 2 <br>• 
+Stated with new feature Bomb and started migration to android |• Partial accomplishment of feature 1 & 2 
 
 ## Discussion Items
 Item | Who | Notes |
 ---- | ---- | ---- |
-How to port existing code to be used in an android app| All |•How to implement the new weapon, the Bomb <br>• Refractoring the ship dimensions class
+How to port existing code to be used in an android app| All |• hmm <br>• hmm
+How to implement the new weapon, the Bomb | All |• hmm <br>• hmm
+Refractoring the ship dimensions class | All |• hmm <br>• hmm
+
 
 
 ## Action Items
