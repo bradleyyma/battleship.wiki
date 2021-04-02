@@ -27,8 +27,8 @@ Refractoring the ship dimensions class | All |• hmm <br>• hmm
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| Y | Feature 1 - Bomb| M + B  | 3/31 |
-| N | Feature 2 - Android migration | J + B| 3/31 |
+| Y | Feature 1 - Bomb| M + B  | 4/2 |
+| N | Feature 2 - Android migration | J + B| 4/5 |
 
 
 ## Other Notes & Information
