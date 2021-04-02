@@ -23,7 +23,10 @@
 * Do thorough research on migration strategies.
 
 ## Refactoring Examples:
-1. ![](https://i.gyazo.com/490b0aff112ba4f370c3aedf159b115f.png)
+1. Moving Ship Dimensions/Shape responsibilities to its own class
+![](https://i.gyazo.com/490b0aff112ba4f370c3aedf159b115f.png)
+![](https://i.gyazo.com/79269d8546ad9c97aa82eb7ed5135cd8.png)
+![](https://i.gyazo.com/e8aee08f84e7edb1db0cfc8ab01a2738.png)
 
 ## Meeting minutes for Project Milestone 5:
 * Can be accessed on sidebar to the right (-->)
