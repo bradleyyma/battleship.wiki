@@ -28,5 +28,8 @@
 ![](https://i.gyazo.com/79269d8546ad9c97aa82eb7ed5135cd8.png)
 ![](https://i.gyazo.com/e8aee08f84e7edb1db0cfc8ab01a2738.png)
 
+2. Constants for hard coded values
+![](https://i.gyazo.com/542add0b1e5411fb7cb8e1258b8db162.png)
+
 ## Meeting minutes for Project Milestone 5:
 * Can be accessed on sidebar to the right (-->)
