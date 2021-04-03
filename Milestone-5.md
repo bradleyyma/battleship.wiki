@@ -30,6 +30,7 @@
 
 2. Constants for hard coded values
 ![](https://i.gyazo.com/542add0b1e5411fb7cb8e1258b8db162.png)
+![](https://i.gyazo.com/eb4f85ac0c27bcd9a68f030f0b01fa30.png)
 
 ## Meeting minutes for Project Milestone 5:
 * Can be accessed on sidebar to the right (-->)
