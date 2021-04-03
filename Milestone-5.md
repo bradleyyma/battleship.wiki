@@ -7,9 +7,9 @@
 
 ## Plan
 * As per the different stages in Design thought process, after successful completion of 1st three stages - Empathize, Design, Ideate, we are now at the initial stage of prototype implementation with a lot of discussions, debates, disagreements, agreements and time management.
-* Complete TDD code development of basic requirements of battleship.
-  * Started by refactoring the existing code to accommodate Upper and Lower grids as separate sub classes under main Grid.  
-  * Since we do not need to deal with User I/O this milestone, and only need to implement the business logic of the game with two additional features, we  mainly focused on respective classes. 
+* Complete TDD code development of new feautures of battleship.
+  * Adding a new weapon - the Bomb
+  * Adding a app layer to our project
 
   
 ## Time estimates:
