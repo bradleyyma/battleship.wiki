@@ -44,3 +44,4 @@ What to do for next milestone? | Jaskrit, Bradley, Maxsim | UI will take conside
 
 ## Other Notes & Information
 
+Menu screen to either attack, move, use ability after warning screen
