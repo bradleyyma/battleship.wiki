@@ -18,9 +18,9 @@ Stated code migration to android |• Conducted research and started migrating t
 ## Discussion Items
 Item | Who | Notes |
 ---- | ---- | ---- |
-How to port existing code to be used in an android app| All |• hmm <br>• hmm
-How to implement the new weapon, the Bomb | All |• hmm <br>• hmm
-Refractoring the ship dimensions class | All |• hmm <br>• hmm
+How to port existing code to be used in an android app| All |
+How to implement the new weapon, the Bomb | All |
+Refractoring the ship dimensions class | All |
 
 
 
