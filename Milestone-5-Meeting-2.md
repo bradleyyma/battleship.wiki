@@ -19,7 +19,7 @@ Continued code migration to android |• Conducted research and started migratin
 Item | Who | Notes |
 ---- | ---- | ---- |
 How to port existing code to be used in an android app| All |• hmm <br>• hmm
-Do we want to refractor the way the "SUNK", "HIT", and "MISS" strings are used | All |• hmm <br>• hmm
+Do we want to refractor the way the "SUNK", "HIT", and "MISS" strings are used | All |
 Refractoring the ship dimensions class | All |• hmm <br>• hmm
 
 
