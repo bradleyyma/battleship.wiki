@@ -35,5 +35,8 @@
 
 3. Decoupling Lower Grid and ShipShape
 ![](https://i.gyazo.com/1cf6385cf942a8733f8facbd2cbbd403.png)
+
+4. Weapons now use Template Method Pattern
+![](https://i.gyazo.com/d3fdabe42a9d39632df2c21995299089.png)
 ## Meeting minutes for Project Milestone 5:
 * Can be accessed on sidebar to the right (-->)
