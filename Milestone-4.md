@@ -27,5 +27,5 @@
 * Discuss code with the team member experienced in that area. Read through tests to see the intention of the code. 
 * Discuss design patterns in detail with a partner, look up extra resources
 
-## Meeting minutes for Project Milestone 4: 4 hours
+## Meeting minutes for Project Milestone 4: 6 hours
 * Can be accessed on sidebar to the right (-->)
