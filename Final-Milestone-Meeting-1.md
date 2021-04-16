@@ -12,7 +12,7 @@ People who attended:
 
 Item | Description
 ---- | ----
-Stated with new refactoring of Game class using Singleton Pattern |• Started on implementation
+Stated refactoring of the Game class using Singleton Pattern |• Started on tests and implementation
 Continued code implementation to android |• Conducted research and continued migrating to android
 
 ## Discussion Items
