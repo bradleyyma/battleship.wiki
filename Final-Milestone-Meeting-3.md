@@ -12,13 +12,14 @@ People who attended:
 
 Item | Description
 ---- | ----
- |• Added tests to android functionality
-Continued code implementation to android |• Conducted research and continued migrating to android
+Continued code testing for android |• Added tests to android functionality
+Continued code implementation to android |• Conducted working on the place ship and attack screen.
 
 ## Discussion Items
 Item | Who | Notes |
 ---- | ---- | ---- |
 How to port existing code to be used in an android app| All |
+How to properly implement tests for android UI and code migration | All |
 How to properly implement the singleton pattern into the Game class | All |
 
 
