@@ -21,8 +21,6 @@
 * New technology: we now have to rely on individual experience and research to be able to add a app layer to our business layer.
 ### Mitigation Strategies
 * Do thorough research on migration strategies.
-## Meeting minutes for Final Project Milestone: 4 hours
-* Can be accessed on sidebar to the right (-->)
 
 ## Refactoring Examples:
 1. Moving Ship Dimensions/Shape responsibilities to its own class
@@ -36,5 +34,5 @@
 
 3. Decoupling Lower Grid and ShipShape
 ![](https://i.gyazo.com/1cf6385cf942a8733f8facbd2cbbd403.png)
-## Meeting minutes for Project Milestone 5:
+## Meeting minutes for Project Milestone 5: 4 hours
 * Can be accessed on sidebar to the right (-->)
