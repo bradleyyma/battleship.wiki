@@ -1,5 +1,5 @@
 ## Meeting Information
-**Meeting Date/Time:** 4/16, 3pm-4pm   (1 hour) 
+**Meeting Date/Time:** 4/16, 3pm-4pm   (1 hour)      
 **Meeting Purpose:** To continue the discussion and implementation pertaining new additional features provided.   
 **Meeting Location:** Zoom   
 **Scribe:** Maksim 
