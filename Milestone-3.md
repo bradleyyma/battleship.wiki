@@ -26,5 +26,5 @@
 * Follow TDD strategies to make sure our new refactored grid class is up and running before attempting to start the new requirements. 
 * Discuss code with the team member experienced in that area. Read through tests to see the intention of the code.
 
-## Meeting minutes for Project Milestone 3:
+## Meeting minutes for Project Milestone 3: 4 hours
 * Can be accessed on sidebar to the right (-->)
