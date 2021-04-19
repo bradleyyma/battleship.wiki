@@ -1,5 +1,6 @@
 ## Issues from Previous Milestone
 * Migrating existing code into an android version
+* Add android unit tests
 
 ## User Stories/Cases
 1. As a player, I would like to be able to place down a new ship called the Dummy, which tricks the opponent to waste time looking for an actual ship.
@@ -19,7 +20,8 @@
 | Estimated|       3hrs         |      3 hrs  |  5hrs |
 | Actual   |       3hrs    |     5 hrs     |  |
 ## Project Risks:
-* New technology: we now have to rely on individual experience and research to be able to add a app layer to our business layer.
+* New technology: we now have to rely on individual experience and research to be able to add an app layer to our business layer.
+  * Unfamiliar on how to test android apps
 ### Mitigation Strategies
 * Do thorough research on migration strategies.
 ## Meeting minutes for Final Project Milestone: 5 hours
