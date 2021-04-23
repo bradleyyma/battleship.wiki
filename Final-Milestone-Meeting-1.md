@@ -12,7 +12,7 @@ People who attended:
 
 Item | Description
 ---- | ----
-Stated refactoring of the Game class using Singleton Pattern |• Started on tests and implementation
+• Started on tests and implementation
 Continued code implementation to android |• Started working on the place ship and attack screen.
 
 ## Discussion Items
