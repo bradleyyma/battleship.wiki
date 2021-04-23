@@ -12,7 +12,7 @@ People who attended:
 
 Item | Description
 ---- | ----
-Adding the Dummy Ships | * Adding new field to Ship class </br> * Modifying fleet getters to acknowledge that Dummy does not count as sunk ship
+Adding the Dummy Ships | • Adding new field to Ship class <br> •Modifying fleet getters to acknowledge that Dummy does not count as sunk ship
 Continued code implementation to android |• Started working on the place ship and attack screen.
 
 ## Discussion Items
