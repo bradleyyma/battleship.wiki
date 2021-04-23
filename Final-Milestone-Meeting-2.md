@@ -1,5 +1,5 @@
 ## Meeting Information
-**Meeting Date/Time:** 4/12, 4pm-6pm (2 hours)      
+**Meeting Date/Time:** 4/16, 3pm-5pm (2 hours)      
 **Meeting Purpose:** To continue the discussion and implementation pertaining new additional features provided.   
 **Meeting Location:** Zoom   
 **Scribe:** Maksim 
@@ -18,16 +18,18 @@ Continued code implementation to android |• Continued working on the place shi
 ## Discussion Items
 Item | Who | Notes |
 ---- | ---- | ---- |
-How to port existing code to be used in an android app| All |
-How to properly implement the singleton pattern into the Game class | All |
+Frameworks to use for Android testing? | B | * Decide to use Robolectric for local Android tests <br> * Use Espresso for UI/Instrumented test (if time allows)
+Final Documentation for Project Submission | All | * Need to update UML for submission <br> * Delegate sections to each member
 
 
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| Y | Feature 1 - Singleton Game class | M + B  | 4/12 |
+| N | Android Tests | B  | 4/25 |
 | N | Feature 2 - Android migration | J + B| 4/25 |
+| N | Project Submission | All | 4/25
+
 
 
 ## Other Notes & Information
