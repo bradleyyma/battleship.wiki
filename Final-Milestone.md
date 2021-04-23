@@ -24,7 +24,7 @@
   * Unfamiliar on how to test android apps
 ### Mitigation Strategies
 * Do thorough research on migration strategies.
-## Meeting minutes for Final Project Milestone: 5 hours
+## Meeting minutes for Final Project Milestone: 6.5 hours
 * Can be accessed on sidebar to the right (-->)
 
 ## Refactoring Examples:
