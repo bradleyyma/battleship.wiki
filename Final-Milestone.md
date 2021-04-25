@@ -40,6 +40,6 @@
 3. Decoupling Lower Grid and ShipShape
 ![](https://i.gyazo.com/1cf6385cf942a8733f8facbd2cbbd403.png)
 
-4. Using Java's array copy instead of manual copy
+4. Using Java's array copy instead of manual copy  
 ![](https://i.gyazo.com/65b28a9febdfaa55c933186aca3722dc.png)
 ![](https://i.gyazo.com/8f2f34795aae9bc3c316852b9d8774c0.png)
