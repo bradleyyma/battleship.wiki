@@ -46,10 +46,10 @@
 
 5. 
 ![](https://i.ibb.co/Z2wkbnR/ooad-1.jpg)
-![](https://ibb.co/VmtkK9G)
-![](https://ibb.co/CWTBSnx)
-![](https://ibb.co/ZBZ2h8n)
-![](https://ibb.co/bNFfXTs)
+![](https://i.ibb.co/0tczw2L/ooad-2.jpg)
+![](https://i.ibb.co/4J5W0jB/ooad-3.jpg)
+![](https://i.ibb.co/v3tXJP7/ooad-4.jpg)
+![](https://i.ibb.co/bNFfXTs/ooad-5.jpg)
 
 6. Duplicate code smell in bomb logic  
 ![](https://i.gyazo.com/d003b5610ef7c05cd9659f5f570d109f.png)
