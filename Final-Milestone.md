@@ -52,5 +52,7 @@
 ![](https://i.ibb.co/bNFfXTs/ooad-5.jpg)
 
 6. Duplicate code smell in bomb logic  
-![](https://i.gyazo.com/d003b5610ef7c05cd9659f5f570d109f.png)
-![](https://i.gyazo.com/53d1bc366f0f3852fe0aea8d996ca68e.png)
+![](https://i.gyazo.com/3da80af045758b0e791ddb80f2030286.png)
+![](https://i.gyazo.com/c45316963ffded19d55d4854017e283b.png)
+![](https://i.gyazo.com/75cb3b2216ae8e0cef43df678564fec7.png)
+![](https://i.gyazo.com/c1078432de3d5adc18fd7d043b855334.png)
