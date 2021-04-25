@@ -18,7 +18,7 @@
 |          | Dummy | Phone App Place Screen | Phone Attack Screen |
 | -------- | ------------------ | ----------- | ------- |
 | Estimated|       3hrs         |      3 hrs  |  5hrs |
-| Actual   |       3hrs    |     5 hrs     |  |
+| Actual   |       3hrs    |     5 hrs     |  5 hrs|
 ## Project Risks:
 * New technology: we now have to rely on individual experience and research to be able to add an app layer to our business layer.
   * Unfamiliar on how to test android apps
