@@ -49,7 +49,7 @@
 ![](https://i.ibb.co/v3tXJP7/ooad-4.jpg)
 ![](https://i.ibb.co/vLhtkp3/ooad-5.jpg)
 
-7. Duplicate code smell in bomb logic  
+6. Duplicate code smell in bomb logic  
 ![](https://i.gyazo.com/3da80af045758b0e791ddb80f2030286.png)
 ![](https://i.gyazo.com/c45316963ffded19d55d4854017e283b.png)
 ![](https://i.gyazo.com/75cb3b2216ae8e0cef43df678564fec7.png)
