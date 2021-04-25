@@ -44,14 +44,12 @@
 ![](https://i.gyazo.com/65b28a9febdfaa55c933186aca3722dc.png)
 ![](https://i.gyazo.com/8f2f34795aae9bc3c316852b9d8774c0.png)
 
-5. 
-![](https://i.ibb.co/Z2wkbnR/ooad-1.jpg)
-![](https://i.ibb.co/0tczw2L/ooad-2.jpg)
+5. Extracted cloned code for drawing grid 
 ![](https://i.ibb.co/4J5W0jB/ooad-3.jpg)
 ![](https://i.ibb.co/v3tXJP7/ooad-4.jpg)
-![](https://i.ibb.co/bNFfXTs/ooad-5.jpg)
+![](https://i.ibb.co/vLhtkp3/ooad-5.jpg)
 
-6. Duplicate code smell in bomb logic  
+7. Duplicate code smell in bomb logic  
 ![](https://i.gyazo.com/3da80af045758b0e791ddb80f2030286.png)
 ![](https://i.gyazo.com/c45316963ffded19d55d4854017e283b.png)
 ![](https://i.gyazo.com/75cb3b2216ae8e0cef43df678564fec7.png)
