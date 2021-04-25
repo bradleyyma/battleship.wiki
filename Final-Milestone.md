@@ -45,7 +45,7 @@
 ![](https://i.gyazo.com/8f2f34795aae9bc3c316852b9d8774c0.png)
 
 5. 
-![](https://ibb.co/dm3zHds)
+![](https://i.ibb.co/Z2wkbnR/ooad-1.jpg)
 ![](https://ibb.co/VmtkK9G)
 ![](https://ibb.co/CWTBSnx)
 ![](https://ibb.co/ZBZ2h8n)
