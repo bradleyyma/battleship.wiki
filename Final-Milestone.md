@@ -50,3 +50,7 @@
 ![](https://ibb.co/CWTBSnx)
 ![](https://ibb.co/ZBZ2h8n)
 ![](https://ibb.co/bNFfXTs)
+
+6. Duplicate code smell in bomb logic  
+![](https://i.gyazo.com/d003b5610ef7c05cd9659f5f570d109f.png)
+![](https://i.gyazo.com/53d1bc366f0f3852fe0aea8d996ca68e.png)
