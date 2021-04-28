@@ -39,9 +39,4 @@ Item | Who | Notes |
 What more needed to release to app store?| Jaskrit, Maksim, Bradley | If we were to release this on the app store what more would we have to do to make it ready to give to users? 
 
 
-
-## Action Items (TODO after meeting)
-| Done? | Item | Responsible | Due Date |
-| ---- | ---- | ---- | ---- |
-
 ## Other Notes & Information
