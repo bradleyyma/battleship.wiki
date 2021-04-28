@@ -6,7 +6,7 @@
 
 # Attendees
 People who will attend:
-- Team Members: Bradley, Anusha, Jaskrit, Maksim
+- Team Members: Bradley, Jaskrit, Maksim
 - Grader: Abhas
 
 # Agenda
