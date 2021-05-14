@@ -1,1 +1,1 @@
-Welcome to the battleship wiki!
+Welcome to the CSCI4448 Team Caterpillars wiki!
