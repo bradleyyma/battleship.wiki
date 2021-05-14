@@ -1,1 +1,2 @@
-Welcome to the CSCI4448 Team Caterpillars wiki!
+## Welcome to the CSCI4448 Team Caterpillars wiki!
+Here lies our wiki page that documents our meeting minutes throughout the semester. Hopefully this lays a clear recording of our progress as a team and of our Battleship project!
